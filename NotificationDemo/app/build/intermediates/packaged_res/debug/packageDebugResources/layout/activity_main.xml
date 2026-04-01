@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Notification Demo"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="40dp" />
+
+    <Button android:id="@+id/btnSimple"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Simple Notification"
+        android:layout_marginBottom="16dp" />
+
+    <Button android:id="@+id/btnBigText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Big Text Notification"
+        android:layout_marginBottom="16dp" />
+
+    <Button android:id="@+id/btnProgress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Progress Notification"
+        android:layout_marginBottom="16dp" />
+
+    <Button android:id="@+id/btnCancel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cancel Last Notification"
+        android:backgroundTint="#F44336" />
+
+</LinearLayout>
